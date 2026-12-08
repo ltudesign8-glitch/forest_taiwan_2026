@@ -3,84 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> 國產材台灣館 森產 </title>
-    <!-- 載入 Tailwind CSS -->
+    
+    <!-- [修改處 1] 瀏覽器分頁標題 -->
+    <title>國產材台灣館 森產 FOREST TAIWAN</title>
+    
+    <!-- 載入 Tailwind CSS 樣式庫 -->
     <script src="https://cdn.tailwindcss.com"></script>
+    
     <style>
-        /* 設置 Inter 字體作為主要字體 */
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        /* 引入 Google Fonts 字體 (增加 Noto Sans TC 讓中文字體更美觀) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Noto+Sans+TC:wght@400;500;700&display=swap');
+        
         body {
-            font-family: 'Inter', sans-serif;
-            background-color: #AFCAB3; /* 淺灰色背景 */
-            color: #1f2937; /* 深灰色文字 */
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            /* [修改處 2] 網頁整體背景顏色：目前為柔和的淺綠色 */
+            background-color: #eef5f0; 
+            color: #1f2937; /* 預設深灰色文字 */
             min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
             padding: 20px;
         }
+        
+        /* 按鈕動態效果設定 */
         .link-button {
             transition: all 0.3s ease;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            /* 淺灰色按鈕的主色調 */
         }
         .link-button:hover {
-            transform: translateY(-2px);
+            transform: translateY(-2px); /* 滑鼠移過去時微微上浮 */
             box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
         }
     </style>
 </head>
 <body>
 
-    <div class="w-full max-w-md mx-auto text-center p-6 sm:p-8 bg-white rounded-xl shadow-2xl">
-        <!-- 標題區塊：已統一為 2XL 字體、黑色、三行獨立顯示 -->
+    <!-- 白色主卡片容器 -->
+    <div class="w-full max-w-md mx-auto text-center p-6 sm:p-8 bg-white rounded-xl shadow-2xl border border-emerald-100">
+        
+        <!-- [修改處 3] 頁面主標題區塊 -->
         <header class="mb-8">
-            <p class="text-2xl font-bold text-gray-900 leading-tight">2026</p>
-            <p class="text-2xl font-bold text-gray-900 leading-tight mt-1">CREATIVE TAICHUNG</p>
-            <p class="text-2xl font-bold text-gray-900 leading-tight mt-1">DESIGN HUB</p>
+            <p class="text-xl font-bold text-emerald-900 tracking-wider leading-tight">國產材台灣館</p>
+            <p class="text-3xl font-bold text-emerald-800 leading-tight mt-2">森產</p>
+            <p class="text-lg font-semibold text-emerald-700 tracking-widest leading-tight mt-1">FOREST TAIWAN</p>
         </header>
 
-        <!-- 連結按鈕區塊 -->
+        <!-- [修改處 4] 連結按鈕區塊 -->
         <div class="space-y-4">
-            <!-- 1. 森產官方網站 -->
-            <a href="https://forestaiwan.com" target="_blank" class="link-button flex items-center justify-center w-full py-3 px-6 bg-gray-100 text-gray-700 font-semibold rounded-lg shadow-lg hover:bg-gray-200">
-                <!-- 網站圖示 (Inline SVG) -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 mr-3">
-                    <path d="M12 2a10 10 0 0 0 10 10 10 10 0 0 0-10 10A10 10 0 0 0 2 12 10 10 0 0 0 12 2z"></path>
-                    <line x1="2.05" y1="12" x2="21.95" y2="12"></line>
-                    <path d="M12 2.05V21.95"></path>
-                    <path d="M7.4 5.37l9.2 13.26"></path>
-                    <path d="M5.37 7.4l13.26 9.2"></path>
+            
+            <!-- 選項 1：森產官方網站 -->
+            <a href="https://forestaiwan.com" target="_blank" rel="noopener noreferrer" class="link-button flex items-center justify-center w-full py-3.5 px-6 bg-emerald-50/80 text-emerald-950 font-semibold rounded-lg border border-emerald-200/60 hover:bg-emerald-100">
+                <!-- 地球/網站圖示 -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 mr-3 text-emerald-700">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
                 </svg>
                 森產官方網站
             </a>
 
-            <!-- 2. 動滿意度調查問卷 -->
-            <a href="https://forms.gle/pVRDD2VhjZgBbNNcA" target="_blank" class="link-button flex items-center justify-center w-full py-3 px-6 bg-gray-100 text-gray-700 font-semibold rounded-lg shadow-lg hover:bg-gray-200">
-                <!-- Facebook 圖示 (Inline SVG) -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 mr-3">
-                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            <!-- 選項 2：活動滿意度調查問卷 -->
+            <a href="https://forms.gle/pVRDD2VhjZgBbNNcA" target="_blank" rel="noopener noreferrer" class="link-button flex items-center justify-center w-full py-3.5 px-6 bg-emerald-50/80 text-emerald-950 font-semibold rounded-lg border border-emerald-200/60 hover:bg-emerald-100">
+                <!-- 問卷/勾選清單圖示 -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 mr-3 text-emerald-700">
+                    <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                    <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                    <path d="m9 14 2 2 4-4"></path>
                 </svg>
-                動滿意度調查問卷
+                活動滿意度調查問卷
             </a>
 
-            <!-- 3.  -->
-            <a href="https://forestaiwan.com/forest-issue/" target="_blank" class="link-button flex items-center justify-center w-full py-3 px-6 bg-gray-100 text-gray-700 font-semibold rounded-lg shadow-lg hover:bg-gray-200">
-                <!-- Instagram 圖示 (Inline SVG) -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 mr-3">
-                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            <!-- 選項 3：線上專刊閱讀 -->
+            <a href="https://forestaiwan.com/forest-issue/" target="_blank" rel="noopener noreferrer" class="link-button flex items-center justify-center w-full py-3.5 px-6 bg-emerald-50/80 text-emerald-950 font-semibold rounded-lg border border-emerald-200/60 hover:bg-emerald-100">
+                <!-- 書本/閱讀圖示 -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 mr-3 text-emerald-700">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
                 </svg>
                 線上專刊閱讀
             </a>
-            
+
         </div>
 
-        <!-- 腳註/版權資訊 -->
+        <!-- [修改處 5] 頁尾版權資訊 -->
         <footer class="mt-8 pt-4 border-t border-gray-200">
-            <p class="text-xs text-gray-400">
-                &copy; 2026 Creative Taichung
+            <p class="text-xs text-gray-500">
+                &copy; 2026 FOREST TAIWAN
             </p>
         </footer>
     </div>
